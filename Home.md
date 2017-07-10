@@ -1,0 +1,3 @@
+Welcome to the Quasar2 wiki!
+
+more to come...
